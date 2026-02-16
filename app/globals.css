@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body font */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fancy background effect */
+body::before {
+  content: '';
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,255,255,0.1), transparent 70%);
+  top: -200px;
+  left: -200px;
+  z-index: 0;
+  animation: float 10s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(20px) rotate(15deg); }
+}
